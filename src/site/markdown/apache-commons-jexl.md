@@ -2,15 +2,16 @@
 
 ## Information
 
-Apache Commons JEXL is a library intended to facilitate the implementation of dynamic and scripting features in 
-applications and frameworks written in Java. It provides a small footprint scripting engine for Java, inspired by 
+Apache Commons JEXL is a library intended to facilitate the implementation of dynamic and scripting features in
+applications and frameworks written in Java. It provides a small footprint scripting engine for Java, inspired by
 JSTL Expression Language (EL) and Velocity, but with more powerful features such as full flow control (loops, if/else).
 
 JEXL is often used for:
-*   Configuration files that require some logic.
-*   Business rules engines.
-*   Data validation.
-*   Dynamic filtering and sorting.
+
+* Configuration files that require some logic.
+* Business rules engines.
+* Data validation.
+* Dynamic filtering and sorting.
 
 ## Installation
 

@@ -48,13 +48,13 @@ cost, lightweight, moderate force and stroke.
 
 ### Design trade-offs
 
-| Type   | Force | Stroke | Speed | Power  | Complexity | Cost  |
-|--------|-------|--------|-------|--------|------------|-------|
-| PAM    | High  | Medium | Fast  | Pneumatic | Low     | Low   |
-| DEA    | Medium| Large  | Fast  | Electric (HV) | High | Medium |
-| SMA    | High  | Small  | Slow  | Thermal | Low       | Low   |
-| TCP    | Low   | Medium | Slow  | Thermal | Low       | Very low |
-| Hydrogel| Low  | Large  | Slow  | Chemical/thermal | Low | Low |
+| Type     | Force  | Stroke | Speed | Power            | Complexity | Cost     |
+|----------|--------|--------|-------|------------------|------------|----------|
+| PAM      | High   | Medium | Fast  | Pneumatic        | Low        | Low      |
+| DEA      | Medium | Large  | Fast  | Electric (HV)    | High       | Medium   |
+| SMA      | High   | Small  | Slow  | Thermal          | Low        | Low      |
+| TCP      | Low    | Medium | Slow  | Thermal          | Low        | Very low |
+| Hydrogel | Low    | Large  | Slow  | Chemical/thermal | Low        | Low      |
 
 * For compliant manipulation tasks, PAMs offer the best balance of force, compliance, and simplicity.
 * DEAs require high-voltage amplifiers (1–10 kV); this limits practical deployment outside research labs.

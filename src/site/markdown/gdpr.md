@@ -8,7 +8,8 @@ applies to any organisation — regardless of location — that processes person
 ### Key Principles (Article 5)
 
 * **Lawfulness, fairness and transparency** — processing must have a legal basis and be transparent to the data subject.
-* **Purpose limitation** — data collected for specified, explicit, legitimate purposes; not further processed incompatibly.
+* **Purpose limitation** — data collected for specified, explicit, legitimate purposes; not further processed
+  incompatibly.
 * **Data minimisation** — only data adequate and necessary for the purpose may be collected.
 * **Accuracy** — data must be kept accurate and up to date.
 * **Storage limitation** — data must not be kept longer than necessary.

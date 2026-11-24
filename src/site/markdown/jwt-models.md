@@ -44,19 +44,20 @@ The payload contains claims — statements about an entity (typically the user) 
 
 ### Standard Claims
 
-| Claim | Name              | Description                                          |
-|-------|-------------------|------------------------------------------------------|
-| `iss` | Issuer            | Who issued the token (URL of the authorization server) |
-| `sub` | Subject           | Who the token is about (user ID or entity identifier) |
-| `aud` | Audience          | Who the token is intended for (API or service URL)   |
-| `exp` | Expiration Time   | Unix timestamp after which the token must not be accepted |
-| `iat` | Issued At         | Unix timestamp when the token was issued             |
-| `nbf` | Not Before        | Unix timestamp before which the token must not be accepted |
-| `jti` | JWT ID            | Unique identifier for the token (used to prevent replay) |
+| Claim | Name            | Description                                                |
+|-------|-----------------|------------------------------------------------------------|
+| `iss` | Issuer          | Who issued the token (URL of the authorization server)     |
+| `sub` | Subject         | Who the token is about (user ID or entity identifier)      |
+| `aud` | Audience        | Who the token is intended for (API or service URL)         |
+| `exp` | Expiration Time | Unix timestamp after which the token must not be accepted  |
+| `iat` | Issued At       | Unix timestamp when the token was issued                   |
+| `nbf` | Not Before      | Unix timestamp before which the token must not be accepted |
+| `jti` | JWT ID          | Unique identifier for the token (used to prevent replay)   |
 
 ### Signature
 
-The signature is computed over `base64url(header) + "." + base64url(payload)` using the algorithm declared in the header. It prevents tampering with the token contents.
+The signature is computed over `base64url(header) + "." + base64url(payload)` using the algorithm declared in the
+header. It prevents tampering with the token contents.
 
 ## Token Types
 
@@ -83,14 +84,14 @@ The signature is computed over `base64url(header) + "." + base64url(payload)` us
 
 ## Signing Algorithms
 
-| Algorithm | Type       | Description                                              | Use case                        |
-|-----------|------------|----------------------------------------------------------|---------------------------------|
-| `HS256`   | Symmetric  | HMAC-SHA256 — shared secret between issuer and verifier  | Single-server or internal APIs  |
-| `HS384`   | Symmetric  | HMAC-SHA384                                              | Same as HS256, stronger hash    |
-| `RS256`   | Asymmetric | RSA + SHA256 — private key signs, public key verifies    | Distributed systems, public APIs |
-| `RS512`   | Asymmetric | RSA + SHA512                                             | Same as RS256, stronger hash    |
-| `ES256`   | Asymmetric | ECDSA + P-256 + SHA256 — smaller key, similar security   | Mobile, IoT, performance-sensitive |
-| `EdDSA`   | Asymmetric | Ed25519 — fast, compact, modern                          | Modern systems                  |
+| Algorithm | Type       | Description                                             | Use case                           |
+|-----------|------------|---------------------------------------------------------|------------------------------------|
+| `HS256`   | Symmetric  | HMAC-SHA256 — shared secret between issuer and verifier | Single-server or internal APIs     |
+| `HS384`   | Symmetric  | HMAC-SHA384                                             | Same as HS256, stronger hash       |
+| `RS256`   | Asymmetric | RSA + SHA256 — private key signs, public key verifies   | Distributed systems, public APIs   |
+| `RS512`   | Asymmetric | RSA + SHA512                                            | Same as RS256, stronger hash       |
+| `ES256`   | Asymmetric | ECDSA + P-256 + SHA256 — smaller key, similar security  | Mobile, IoT, performance-sensitive |
+| `EdDSA`   | Asymmetric | Ed25519 — fast, compact, modern                         | Modern systems                     |
 
 Prefer **RS256** or **ES256** for public-facing APIs because the public key can be published (JWKS endpoint) and
 verifiers do not need the private key.

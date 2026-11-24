@@ -103,8 +103,8 @@ before rollout.
 - **No "Official" Google SDK Image**: Google does not provide a pre-built Docker image with the Android SDK.
 - **CircleCI Android Images**: The most widely accepted community standard for CI is `cimg/android` (e.g.,
   `cimg/android:2024.01`).
-- **SMI Recommendation**: Developers should build their own organization-specific images based on their preferred OS (
-  e.g., Rocky Linux) using the template below to ensure full control over security and versions.
+- **SMI Recommendation**: Developers should build their own organization-specific images based on their preferred OS
+  (e.g., Rocky Linux) using the template below to ensure full control over security and versions.
 
 ### Standard SMI Docker Template
 

@@ -56,17 +56,17 @@ htmx.config.refreshOnHistoryMiss = true;
 
 ### Core Attributes
 
-| Attribute      | Description                                                                 |
-|----------------|-----------------------------------------------------------------------------|
-| `hx-get`       | Issues a GET request to the given URL                                       |
-| `hx-post`      | Issues a POST request                                                       |
-| `hx-put`       | Issues a PUT request                                                        |
-| `hx-delete`    | Issues a DELETE request                                                     |
-| `hx-target`    | CSS selector for the element to update (default: the element itself)        |
+| Attribute      | Description                                                                    |
+|----------------|--------------------------------------------------------------------------------|
+| `hx-get`       | Issues a GET request to the given URL                                          |
+| `hx-post`      | Issues a POST request                                                          |
+| `hx-put`       | Issues a PUT request                                                           |
+| `hx-delete`    | Issues a DELETE request                                                        |
+| `hx-target`    | CSS selector for the element to update (default: the element itself)           |
 | `hx-swap`      | How to swap the response: `innerHTML`, `outerHTML`, `beforeend`, `afterend`, … |
-| `hx-trigger`   | Event that triggers the request (default: natural event for the element)    |
-| `hx-indicator` | CSS selector for a loading indicator shown during the request               |
-| `hx-push-url`  | Push a new URL to the browser history after the request                     |
+| `hx-trigger`   | Event that triggers the request (default: natural event for the element)       |
+| `hx-indicator` | CSS selector for a loading indicator shown during the request                  |
+| `hx-push-url`  | Push a new URL to the browser history after the request                        |
 
 ### Basic Example — Click to Load
 

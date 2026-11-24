@@ -11,6 +11,7 @@ the existing Options API, improved TypeScript support, and better performance. V
 December 31, 2023.
 
 **Composition API vs Options API:**
+
 - Options API: organizes code by option type (data, methods, computed, watch). Classic Vue 2 style.
 - Composition API: organizes code by logical concern using `setup()` or `<script setup>`. Preferred for Vue 3.
 

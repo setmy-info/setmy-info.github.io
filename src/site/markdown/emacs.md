@@ -91,28 +91,28 @@ M is the Meta key (Alt on most keyboards). C is Control.
 
 ### Essential Key Bindings
 
-| Key binding   | Action                                      |
-|---------------|---------------------------------------------|
-| `C-x C-f`     | Open (find) file                            |
-| `C-x C-s`     | Save current buffer                         |
-| `C-x C-w`     | Save buffer as (write to new file)          |
-| `C-x C-c`     | Quit Emacs                                  |
-| `C-g`         | Cancel current command                      |
-| `M-x`         | Open command prompt (run any command by name)|
-| `C-x b`       | Switch to buffer                            |
-| `C-x k`       | Kill (close) buffer                         |
-| `C-x 2`       | Split window horizontally                   |
-| `C-x 3`       | Split window vertically                     |
-| `C-x o`       | Switch to other window                      |
-| `C-space`     | Set mark (start selection)                  |
-| `M-w`         | Copy region                                 |
-| `C-w`         | Cut region                                  |
-| `C-y`         | Yank (paste)                                |
-| `C-/`         | Undo                                        |
-| `C-s`         | Incremental search forward                  |
-| `C-r`         | Incremental search backward                 |
-| `M-%`         | Query replace                               |
-| `M-g g`       | Go to line number                           |
+| Key binding | Action                                        |
+|-------------|-----------------------------------------------|
+| `C-x C-f`   | Open (find) file                              |
+| `C-x C-s`   | Save current buffer                           |
+| `C-x C-w`   | Save buffer as (write to new file)            |
+| `C-x C-c`   | Quit Emacs                                    |
+| `C-g`       | Cancel current command                        |
+| `M-x`       | Open command prompt (run any command by name) |
+| `C-x b`     | Switch to buffer                              |
+| `C-x k`     | Kill (close) buffer                           |
+| `C-x 2`     | Split window horizontally                     |
+| `C-x 3`     | Split window vertically                       |
+| `C-x o`     | Switch to other window                        |
+| `C-space`   | Set mark (start selection)                    |
+| `M-w`       | Copy region                                   |
+| `C-w`       | Cut region                                    |
+| `C-y`       | Yank (paste)                                  |
+| `C-/`       | Undo                                          |
+| `C-s`       | Incremental search forward                    |
+| `C-r`       | Incremental search backward                   |
+| `M-%`       | Query replace                                 |
+| `M-g g`     | Go to line number                             |
 
 ### Running a Shell
 

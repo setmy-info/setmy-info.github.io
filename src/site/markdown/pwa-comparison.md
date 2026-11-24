@@ -62,8 +62,8 @@ App Store ecosystem.
   have several UX hurdles compared to Android.
 * **Storage Eviction**: iOS may aggressively delete PWA storage (indexedDB, LocalStorage) if the app is not used for a
   certain period (usually 7 days of inactivity), which is problematic for offline-heavy apps.
-* **Hardware Access**: Lack of support for WebBluetooth, WebUSB, and WebNFC. No access to FaceID/TouchID via Web APIs (
-  limited to WebAuthn).
+* **Hardware Access**: Lack of support for WebBluetooth, WebUSB, and WebNFC. No access to FaceID/TouchID via Web APIs
+  (limited to WebAuthn).
 * **Cryptography & Security**: No access to the Secure Enclave for hardware-backed key storage. PWAs are limited to
   WebAuthn for device-bound keys, which does not allow general-purpose application data encryption via hardware keys.
   PWAs cannot use system-level VPNs or specialized networking hardware.

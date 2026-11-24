@@ -97,8 +97,8 @@ Install [Quicklisp](quicklisp.md).
 
 #### Run system (project/app)
 
-TODO : how to download dependencies, so application can be executed, locally, by developer with all its dependencies (
-for example with alexandria)?
+TODO : how to download dependencies, so application can be executed, locally, by developer with all its dependencies
+(for example with alexandria)?
 
 #### Packaging system (project/app)
 

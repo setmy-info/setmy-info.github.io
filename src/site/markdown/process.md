@@ -14,13 +14,13 @@ outputs.
 1. **Steps** — ordered activities that make up the process. Each step should have a clear entry condition, action,
    and exit condition.
 2. **Roles** — people or systems responsible for executing steps. Roles are described using RACI:
-   * **R** (Responsible) — does the work.
-   * **A** (Accountable) — owns the outcome, approves the result.
-   * **C** (Consulted) — provides input before or during the step.
-   * **I** (Informed) — notified of progress or results.
+    * **R** (Responsible) — does the work.
+    * **A** (Accountable) — owns the outcome, approves the result.
+    * **C** (Consulted) — provides input before or during the step.
+    * **I** (Informed) — notified of progress or results.
 3. **Artifacts** — versioned, traceable items produced or consumed by the process:
-   * **Input artifacts** — what the process requires to start (e.g. requirements document, ticket).
-   * **Output artifacts** — what the process produces (e.g. tested feature, deployment record, report).
+    * **Input artifacts** — what the process requires to start (e.g. requirements document, ticket).
+    * **Output artifacts** — what the process produces (e.g. tested feature, deployment record, report).
 
 Process produces results (artifacts).
 

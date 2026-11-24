@@ -8,13 +8,13 @@ analysing, and visualising spatial data.
 
 ### Geometry Types
 
-| Type       | Description                           | Example                    |
-|------------|---------------------------------------|----------------------------|
-| Point      | Single coordinate pair                | GPS fix, address           |
-| LineString | Ordered sequence of points            | Road, river                |
-| Polygon    | Closed ring of points (area)          | Building footprint, region |
-| MultiXxx   | Collection of same geometry type      | Archipelago, multi-lane    |
-| Raster     | Grid of cells with values             | Elevation model, satellite |
+| Type       | Description                      | Example                    |
+|------------|----------------------------------|----------------------------|
+| Point      | Single coordinate pair           | GPS fix, address           |
+| LineString | Ordered sequence of points       | Road, river                |
+| Polygon    | Closed ring of points (area)     | Building footprint, region |
+| MultiXxx   | Collection of same geometry type | Archipelago, multi-lane    |
+| Raster     | Grid of cells with values        | Elevation model, satellite |
 
 ### Coordinate Reference Systems (CRS)
 
@@ -27,14 +27,14 @@ CRS conversions are done with GDAL/OGR (`ogr2ogr`), PROJ library, or PostGIS (`S
 
 ### Common File Formats
 
-| Format      | Type     | Notes                                              |
-|-------------|----------|----------------------------------------------------|
-| Shapefile   | Vector   | De-facto legacy standard; multiple files (.shp, .dbf, .shx, .prj) |
-| GeoJSON     | Vector   | JSON-based; easy for web and APIs                  |
-| GeoPackage  | Vector   | SQLite-based; modern single-file alternative to Shapefile |
-| KML/KMZ     | Vector   | Google Earth format                                |
-| GeoTIFF     | Raster   | TIFF with embedded CRS metadata                    |
-| WKT / WKB   | Vector   | Well-Known Text / Binary; used in databases and APIs |
+| Format     | Type   | Notes                                                             |
+|------------|--------|-------------------------------------------------------------------|
+| Shapefile  | Vector | De-facto legacy standard; multiple files (.shp, .dbf, .shx, .prj) |
+| GeoJSON    | Vector | JSON-based; easy for web and APIs                                 |
+| GeoPackage | Vector | SQLite-based; modern single-file alternative to Shapefile         |
+| KML/KMZ    | Vector | Google Earth format                                               |
+| GeoTIFF    | Raster | TIFF with embedded CRS metadata                                   |
+| WKT / WKB  | Vector | Well-Known Text / Binary; used in databases and APIs              |
 
 ### OGC Web Service Standards
 
@@ -121,7 +121,8 @@ gdalinfo dem.tif
 
 * Always store and exchange data in a documented CRS; default to WGS84 (EPSG:4326) for web APIs and GeoJSON.
 * Use **GeoPackage** instead of Shapefile for new projects — single file, supports longer field names, UTF-8.
-* For metric calculations (area, distance) in Europe, reproject to a local projected CRS (e.g. ETRS89-TM35FIN or L-EST97).
+* For metric calculations (area, distance) in Europe, reproject to a local projected CRS (e.g. ETRS89-TM35FIN or
+  L-EST97).
 * Use **PostGIS** `geography` type (not `geometry`) when working with global datasets to get accurate geodesic
   distance/area calculations without manual projection.
 * GeoServer is the standard open-source OGC service server; use it to publish WMS/WFS from PostGIS or file sources.

@@ -8,7 +8,8 @@ It is not a checklist per item — it is a standing quality gate applied to ever
 
 DoD differs from **Acceptance Criteria**:
 
-* **Acceptance Criteria** — conditions specific to one user story that define when that story meets business requirements.
+* **Acceptance Criteria** — conditions specific to one user story that define when that story meets business
+  requirements.
 * **Definition of Done** — team-wide quality standards applied to every story, regardless of its content.
 
 A strong DoD prevents "done but not really done" situations where work passes sprint review but later requires rework

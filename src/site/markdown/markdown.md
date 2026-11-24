@@ -8,12 +8,12 @@ site generators.
 
 ### Variants and Flavours
 
-| Variant                         | Description                                                              |
-|---------------------------------|--------------------------------------------------------------------------|
-| **CommonMark**                  | Standardised specification resolving ambiguities in original Markdown    |
-| **GitHub Flavored Markdown (GFM)** | Adds tables, strikethrough, task lists, fenced code blocks, autolinks |
-| **MultiMarkdown**               | Extends with footnotes, tables, metadata, cross-references               |
-| **Pandoc Markdown**             | Highly extensible; used for academic and multi-format document workflows |
+| Variant                            | Description                                                              |
+|------------------------------------|--------------------------------------------------------------------------|
+| **CommonMark**                     | Standardised specification resolving ambiguities in original Markdown    |
+| **GitHub Flavored Markdown (GFM)** | Adds tables, strikethrough, task lists, fenced code blocks, autolinks    |
+| **MultiMarkdown**                  | Extends with footnotes, tables, metadata, cross-references               |
+| **Pandoc Markdown**                | Highly extensible; used for academic and multi-format document workflows |
 
 Most editors and platforms (GitHub, GitLab, VS Code, Jekyll, Hexo) support GFM or CommonMark.
 

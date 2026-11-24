@@ -9,23 +9,25 @@ customized Linux system (via Buildroot).
 ### What it is for
 
 Nerves is designed for creating reliable, fault-tolerant firmware for embedded devices. It is commonly used in:
-*   IoT (Internet of Things) devices.
-*   Industrial automation.
-*   Smart home systems.
-*   Remote monitoring and data collection.
+
+* IoT (Internet of Things) devices.
+* Industrial automation.
+* Smart home systems.
+* Remote monitoring and data collection.
 
 ### Key Features
 
-*   **Minimal Linux**: Boots in seconds and includes only what's necessary for the BEAM.
-*   **Reliable Updates**: Built-in support for A/B firmware updates.
-*   **Hardware Support**: First-class support for Raspberry Pi, BeagleBone, and other popular embedded boards.
-*   **Elixir/Erlang ecosystem**: Full access to Mix, Hex, and OTP.
+* **Minimal Linux**: Boots in seconds and includes only what's necessary for the BEAM.
+* **Reliable Updates**: Built-in support for A/B firmware updates.
+* **Hardware Support**: First-class support for Raspberry Pi, BeagleBone, and other popular embedded boards.
+* **Elixir/Erlang ecosystem**: Full access to Mix, Hex, and OTP.
 
 ## Installation and Setup
 
 ### Prerequisites
 
-You need Elixir and Erlang installed. You also need specific tools for firmware creation (like `fwup` and `squashfs-tools`).
+You need Elixir and Erlang installed. You also need specific tools for firmware creation (like `fwup` and
+`squashfs-tools`).
 
 ### Creating a New Project
 

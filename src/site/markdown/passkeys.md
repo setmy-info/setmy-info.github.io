@@ -25,14 +25,14 @@ transmitted), and the public key is stored on the server.
 
 ### Platform support
 
-| Platform             | Authenticator                               |
-|----------------------|---------------------------------------------|
-| iOS / iPadOS 16+     | Face ID, Touch ID (iCloud Keychain sync)    |
-| Android 9+           | Fingerprint/PIN (Google Password Manager sync) |
-| Windows 10/11        | Windows Hello (PIN, face, fingerprint)      |
-| macOS / Safari       | Touch ID (iCloud Keychain sync)             |
-| Hardware keys        | YubiKey, FIDO2 security keys                |
-| Cross-device         | QR code flow — phone authenticates desktop  |
+| Platform         | Authenticator                                  |
+|------------------|------------------------------------------------|
+| iOS / iPadOS 16+ | Face ID, Touch ID (iCloud Keychain sync)       |
+| Android 9+       | Fingerprint/PIN (Google Password Manager sync) |
+| Windows 10/11    | Windows Hello (PIN, face, fingerprint)         |
+| macOS / Safari   | Touch ID (iCloud Keychain sync)                |
+| Hardware keys    | YubiKey, FIDO2 security keys                   |
+| Cross-device     | QR code flow — phone authenticates desktop     |
 
 ### Types
 
@@ -45,25 +45,25 @@ transmitted), and the public key is stored on the server.
 
 Key parameters for a relying party implementation:
 
-| Parameter       | Description                                            | Example              |
-|-----------------|--------------------------------------------------------|----------------------|
-| `rpId`          | Relying Party ID — the domain the credential is bound to | `example.com`       |
-| `rpName`        | Human-readable name shown to the user                  | `My Application`     |
-| `origin`        | Full origin of the web app (must match `rpId`)         | `https://example.com`|
-| `challenge`     | Random bytes (≥16 bytes) sent per authentication request | crypto random       |
-| `userVerification` | Require device PIN/biometric (`required`/`preferred`/`discouraged`) | `preferred` |
-| `attestation`   | Level of device attestation required (`none`/`indirect`/`direct`) | `none` (most sites) |
+| Parameter          | Description                                                         | Example               |
+|--------------------|---------------------------------------------------------------------|-----------------------|
+| `rpId`             | Relying Party ID — the domain the credential is bound to            | `example.com`         |
+| `rpName`           | Human-readable name shown to the user                               | `My Application`      |
+| `origin`           | Full origin of the web app (must match `rpId`)                      | `https://example.com` |
+| `challenge`        | Random bytes (≥16 bytes) sent per authentication request            | crypto random         |
+| `userVerification` | Require device PIN/biometric (`required`/`preferred`/`discouraged`) | `preferred`           |
+| `attestation`      | Level of device attestation required (`none`/`indirect`/`direct`)   | `none` (most sites)   |
 
 ## Usage, tips and tricks
 
 ### Server-side libraries
 
-| Library           | Language   | Notes                              |
-|-------------------|------------|------------------------------------|
-| `SimpleWebAuthn`  | TypeScript | Well-maintained, browser + server  |
-| `py_webauthn`     | Python     | Flask/Django integration           |
-| `java-webauthn-server` | Java  | Yubico's reference implementation  |
-| `webauthn4j`      | Java       | Spring Boot integration available  |
+| Library                | Language   | Notes                             |
+|------------------------|------------|-----------------------------------|
+| `SimpleWebAuthn`       | TypeScript | Well-maintained, browser + server |
+| `py_webauthn`          | Python     | Flask/Django integration          |
+| `java-webauthn-server` | Java       | Yubico's reference implementation |
+| `webauthn4j`           | Java       | Spring Boot integration available |
 
 ### Browser API (registration)
 

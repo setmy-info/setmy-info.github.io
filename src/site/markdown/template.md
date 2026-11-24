@@ -54,8 +54,7 @@ by a blank line.
 Two spaces at the end of a line
 produces a line break.
 
-Text attributes _italic_ or *italic*,
-**bold**, `monospace`, ~~strikethrough~~.
+Text attributes _italic_ or *italic*, **bold**, `monospace`, ~~strikethrough~~.
 
 Combined emphasis with **asterisks and _underscores_**.
 

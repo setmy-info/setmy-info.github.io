@@ -11,31 +11,31 @@ as the recommended modern approach for new projects, but Swing remains widely us
 
 ### Key components
 
-| Component      | Purpose                                    |
-|----------------|--------------------------------------------|
-| `JFrame`       | Top-level application window               |
+| Component      | Purpose                                        |
+|----------------|------------------------------------------------|
+| `JFrame`       | Top-level application window                   |
 | `JPanel`       | General-purpose container for other components |
-| `JButton`      | Clickable button                           |
-| `JLabel`       | Non-editable text or image display         |
-| `JTextField`   | Single-line text input                     |
-| `JTextArea`    | Multi-line text input                      |
-| `JComboBox`    | Drop-down selection list                   |
-| `JTable`       | Tabular data display with optional editing |
-| `JTree`        | Hierarchical tree data display             |
-| `JMenuBar`     | Application menu bar                       |
-| `JDialog`      | Modal or non-modal dialog window           |
-| `JFileChooser` | File open/save dialog                      |
+| `JButton`      | Clickable button                               |
+| `JLabel`       | Non-editable text or image display             |
+| `JTextField`   | Single-line text input                         |
+| `JTextArea`    | Multi-line text input                          |
+| `JComboBox`    | Drop-down selection list                       |
+| `JTable`       | Tabular data display with optional editing     |
+| `JTree`        | Hierarchical tree data display                 |
+| `JMenuBar`     | Application menu bar                           |
+| `JDialog`      | Modal or non-modal dialog window               |
+| `JFileChooser` | File open/save dialog                          |
 
 ### Layout managers
 
-| Layout manager  | Behavior                                               |
-|-----------------|--------------------------------------------------------|
-| `BorderLayout`  | Five regions: North, South, East, West, Center         |
-| `GridLayout`    | Equal-size cells in a grid                             |
-| `FlowLayout`    | Left-to-right, wrapping like text                      |
-| `BoxLayout`     | Single row or column of components                     |
-| `GridBagLayout` | Flexible grid with spanning cells and weights          |
-| `CardLayout`    | Stacked panels, one visible at a time (like tabs)      |
+| Layout manager  | Behavior                                          |
+|-----------------|---------------------------------------------------|
+| `BorderLayout`  | Five regions: North, South, East, West, Center    |
+| `GridLayout`    | Equal-size cells in a grid                        |
+| `FlowLayout`    | Left-to-right, wrapping like text                 |
+| `BoxLayout`     | Single row or column of components                |
+| `GridBagLayout` | Flexible grid with spanning cells and weights     |
+| `CardLayout`    | Stacked panels, one visible at a time (like tabs) |
 
 ## Configuration
 

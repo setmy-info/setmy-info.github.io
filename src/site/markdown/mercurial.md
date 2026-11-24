@@ -146,7 +146,8 @@ hg commit -m "Merge feature-x"
 
 #### Push and Pull with Remotes
 
-You can interact with multiple remote repositories by using their defined names (aliases). A common remote name is `default`.
+You can interact with multiple remote repositories by using their defined names (aliases). A common remote name is
+`default`.
 
 ```shell
 hg push gintra
@@ -178,7 +179,8 @@ To list currently configured paths:
 hg paths
 ```
 
-Since Mercurial doesn't have a direct `remote add` command, you can use shell commands to create or append paths to `.hg/hgrc`:
+Since Mercurial doesn't have a direct `remote add` command, you can use shell commands to create or append paths to
+`.hg/hgrc`:
 
 ```shell
 # Initialize the paths section if it doesn't exist

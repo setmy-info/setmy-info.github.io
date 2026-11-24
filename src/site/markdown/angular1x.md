@@ -50,15 +50,15 @@ AngularJS applications are bootstrapped with a module declaration and `ng-app`:
 
 The `$resource` service maps HTTP methods to object methods. Common patterns:
 
-| Method           | HTTP   | Purpose                 | URL Example | Idempotent | Safe  |
-|------------------|--------|-------------------------|-------------|------------|-------|
-| `User.get()`     | GET    | Retrieve a single user  | `/users/42` | Yes        | Yes   |
-| `User.query()`   | GET    | Retrieve list of users  | `/users`    | Yes        | Yes   |
-| `User.save()`    | POST   | Create a new user       | `/users`    | No         | No    |
-| `User.delete()`  | DELETE | Delete a user           | `/users/42` | Yes        | No    |
-| `User.remove()`  | DELETE | Alias for `delete`      | `/users/42` | Yes        | No    |
-| `user.$update()` | PUT    | Replace entire resource | `/users/42` | Yes        | No    |
-| `user.$patch()`  | PATCH  | Partial update          | `/users/42` | No         | No    |
+| Method           | HTTP   | Purpose                 | URL Example | Idempotent | Safe |
+|------------------|--------|-------------------------|-------------|------------|------|
+| `User.get()`     | GET    | Retrieve a single user  | `/users/42` | Yes        | Yes  |
+| `User.query()`   | GET    | Retrieve list of users  | `/users`    | Yes        | Yes  |
+| `User.save()`    | POST   | Create a new user       | `/users`    | No         | No   |
+| `User.delete()`  | DELETE | Delete a user           | `/users/42` | Yes        | No   |
+| `User.remove()`  | DELETE | Alias for `delete`      | `/users/42` | Yes        | No   |
+| `user.$update()` | PUT    | Replace entire resource | `/users/42` | Yes        | No   |
+| `user.$patch()`  | PATCH  | Partial update          | `/users/42` | No         | No   |
 
 ## Usage, tips and tricks
 

@@ -7,8 +7,8 @@ offering hardware-accelerated 2D/3D graphics, CSS-based styling, FXML for declar
 WebView, and a rich set of built-in controls.
 
 Oracle removed JavaFX from the JDK in Java 11. Development continues as **OpenJFX** — an open-source project under
-the OpenJDK umbrella. Applications target Java 11+ and add OpenJFX as a module or Maven/Gradle dependency. The
-**Scene Builder** visual layout tool generates FXML files without writing XML by hand.
+the OpenJDK umbrella. Applications target Java 11+ and add OpenJFX as a module or Maven/Gradle dependency. The **Scene
+Builder** visual layout tool generates FXML files without writing XML by hand.
 
 ## Installation
 

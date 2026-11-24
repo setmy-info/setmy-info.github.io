@@ -269,10 +269,10 @@ $TTL 3600
 
 * **sudo nano /etc/systemd/resolved.conf**
 
-    [Resolve]
-    DNS=127.0.0.1 192.168.1.10
-    FallbackDNS=192.168.1.1
-    Domains=~.
+  [Resolve]
+  DNS=127.0.0.1 192.168.1.10
+  FallbackDNS=192.168.1.1
+  Domains=~.
 
 sudo systemctl restart systemd-resolved
 

@@ -90,14 +90,14 @@ Place shortcuts or scripts in the folder that opens to run them at login.
 
 ### Useful Keyboard Shortcuts
 
-| Shortcut      | Action                                 |
-|---------------|----------------------------------------|
-| `Win + R`     | Run dialog                             |
-| `Win + X`     | Power user menu (Device Manager, etc.) |
-| `Win + E`     | Open File Explorer                     |
-| `Win + I`     | Settings                               |
-| `Win + L`     | Lock screen                            |
-| `Ctrl + Shift + Esc` | Task Manager                    |
+| Shortcut             | Action                                 |
+|----------------------|----------------------------------------|
+| `Win + R`            | Run dialog                             |
+| `Win + X`            | Power user menu (Device Manager, etc.) |
+| `Win + E`            | Open File Explorer                     |
+| `Win + I`            | Settings                               |
+| `Win + L`            | Lock screen                            |
+| `Ctrl + Shift + Esc` | Task Manager                           |
 
 ### PowerShell vs CMD
 

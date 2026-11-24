@@ -8,11 +8,11 @@ interface.
 
 ### CMS Categories
 
-| Category              | Description                                                                 |
-|-----------------------|-----------------------------------------------------------------------------|
-| **Traditional/Coupled** | Frontend and backend are tightly coupled (e.g. WordPress, Drupal)         |
-| **Headless**          | Backend-only content API; frontend is completely separate (e.g. Contentful, Strapi) |
-| **Decoupled**         | Has a traditional frontend but also exposes APIs for alternative frontends  |
+| Category                | Description                                                                         |
+|-------------------------|-------------------------------------------------------------------------------------|
+| **Traditional/Coupled** | Frontend and backend are tightly coupled (e.g. WordPress, Drupal)                   |
+| **Headless**            | Backend-only content API; frontend is completely separate (e.g. Contentful, Strapi) |
+| **Decoupled**           | Has a traditional frontend but also exposes APIs for alternative frontends          |
 
 ### Content Repository API for Java (JCR)
 

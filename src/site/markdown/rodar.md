@@ -2,22 +2,31 @@
 
 ## Information
 
-Rodar is an open-source, lightweight BPMN 2.0 workflow execution engine built natively in Elixir for the BEAM ecosystem. It enables systems to parse and execute standard business process models directly within Elixir and Phoenix applications with high concurrency, fault tolerance, and low latency.
+Rodar is an open-source, lightweight BPMN 2.0 workflow execution engine built natively in Elixir for the BEAM ecosystem.
+It enables systems to parse and execute standard business process models directly within Elixir and Phoenix applications
+with high concurrency, fault tolerance, and low latency.
 
 ### Key Features
 
 * **BPMN 2.0 Execution**: Executes standard BPMN XML models natively on BEAM.
-* **OTP Concurrency & Fault Tolerance**: Isolates process instances into lightweight BEAM processes with supervision trees.
-* **Embedded Architecture**: Eliminates the overhead of external JVM-based workflow engines when building Elixir-native architectures.
+* **OTP Concurrency & Fault Tolerance**: Isolates process instances into lightweight BEAM processes with supervision
+  trees.
+* **Embedded Architecture**: Eliminates the overhead of external JVM-based workflow engines when building Elixir-native
+  architectures.
 * **Asynchronous & Event-Driven**: Seamlessly integrates with message queues, Phoenix PubSub, and external APIs.
 
 ## Use Cases
 
-* **Microservices & API Orchestration**: Coordinating multi-step service interactions, compensation flows, and distributed transactions using visual workflow definitions.
-* **Long-Running Business Processes**: Managing stateful workflows such as user onboarding, KYC verification, order processing, and subscription lifecycle management.
-* **Event-Driven Automation**: Executing high-throughput, reactive pipelines that respond to real-time events and telemetry data.
-* **Human-in-the-Loop Workflows**: Handling approval chains, manual reviews, and user task assignments combined with automated background processing.
-* **Elixir-Native BPMN Integration**: Running executable business workflows directly inside Elixir/Phoenix applications without maintaining external Java/Camunda/Zeebe clusters.
+* **Microservices & API Orchestration**: Coordinating multi-step service interactions, compensation flows, and
+  distributed transactions using visual workflow definitions.
+* **Long-Running Business Processes**: Managing stateful workflows such as user onboarding, KYC verification, order
+  processing, and subscription lifecycle management.
+* **Event-Driven Automation**: Executing high-throughput, reactive pipelines that respond to real-time events and
+  telemetry data.
+* **Human-in-the-Loop Workflows**: Handling approval chains, manual reviews, and user task assignments combined with
+  automated background processing.
+* **Elixir-Native BPMN Integration**: Running executable business workflows directly inside Elixir/Phoenix applications
+  without maintaining external Java/Camunda/Zeebe clusters.
 
 ## Installation
 

@@ -3,8 +3,8 @@
 ## Information
 
 Jupyter is an open-source, web-based interactive computing environment. Notebooks (`.ipynb` files) combine live code,
-narrative text (Markdown), equations (LaTeX), and visualizations in a single document. Originally created as
-**IPython Notebook**, Jupyter now supports over 40 programming language kernels — including Python, R, and Julia.
+narrative text (Markdown), equations (LaTeX), and visualizations in a single document. Originally created as **IPython
+Notebook**, Jupyter now supports over 40 programming language kernels — including Python, R, and Julia.
 
 **JupyterLab** is the modern, IDE-style successor to the classic Notebook interface, providing a tabbed workspace with
 a file browser, terminal, text editor, and notebook viewer side by side.

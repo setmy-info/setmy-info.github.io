@@ -29,14 +29,14 @@ set PATH=%PATH%;C:\my\tools
 
 Common built-in variables:
 
-| Variable       | Description                            |
-|----------------|----------------------------------------|
-| `%PATH%`       | Executable search path                 |
-| `%TEMP%`       | Temporary files directory              |
-| `%USERPROFILE%`| Current user's home directory          |
-| `%CD%`         | Current working directory              |
-| `%~dp0`        | Directory of the currently running script |
-| `%COMSPEC%`    | Path to cmd.exe                        |
+| Variable        | Description                               |
+|-----------------|-------------------------------------------|
+| `%PATH%`        | Executable search path                    |
+| `%TEMP%`        | Temporary files directory                 |
+| `%USERPROFILE%` | Current user's home directory             |
+| `%CD%`          | Current working directory                 |
+| `%~dp0`         | Directory of the currently running script |
+| `%COMSPEC%`     | Path to cmd.exe                           |
 
 ## Usage, tips and tricks
 

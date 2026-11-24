@@ -113,7 +113,6 @@ sysctl net.netfilter.nf_conntrack_tcp_loose
 
 ## Basic commands
 
-
 ### Flush current ruleset
 
 Use this carefully, especially on remote servers.

@@ -10,7 +10,8 @@ Solaris. The open-source fork OpenSolaris was discontinued in 2010, but the comm
 
 Key Solaris/illumos characteristics:
 
-* **ZFS**: advanced filesystem with copy-on-write, snapshots, built-in RAID, and data integrity checking. See [zfs.md](zfs.md).
+* **ZFS**: advanced filesystem with copy-on-write, snapshots, built-in RAID, and data integrity checking.
+  See [zfs.md](zfs.md).
 * **Zones**: lightweight OS-level virtualisation (similar to Linux containers but predating Docker).
 * **SMF**: Service Management Facility — a robust service supervisor replacing init scripts.
 * **DTrace**: dynamic tracing framework for kernel and application performance analysis.

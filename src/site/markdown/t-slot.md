@@ -9,13 +9,13 @@ industrial automation jigs, and custom enclosures.
 
 **Common profile sizes (width x height in mm):**
 
-| Size      | Typical use                                      |
-|-----------|--------------------------------------------------|
-| 20 x 20   | Light-duty frames, 3D printer structures         |
-| 30 x 30   | Medium-duty frames                               |
-| 40 x 40   | Heavier CNC and machine frames                   |
-| 45 x 45   | Industrial-grade structures, workbenches         |
-| 80 x 80   | Very heavy-duty machine bases                    |
+| Size    | Typical use                              |
+|---------|------------------------------------------|
+| 20 x 20 | Light-duty frames, 3D printer structures |
+| 30 x 30 | Medium-duty frames                       |
+| 40 x 40 | Heavier CNC and machine frames           |
+| 45 x 45 | Industrial-grade structures, workbenches |
+| 80 x 80 | Very heavy-duty machine bases            |
 
 **Key components:**
 

@@ -73,14 +73,14 @@ host fedora {
 
 Key directives:
 
-| Directive               | Purpose                                           |
-|-------------------------|---------------------------------------------------|
-| `default-lease-time`    | Lease duration (seconds) if client doesn't ask    |
-| `max-lease-time`        | Maximum lease duration a client can request       |
-| `option routers`        | Default gateway address                           |
-| `option domain-name-servers` | DNS server addresses                        |
-| `subnet` + `range`      | Dynamic address pool                              |
-| `host` + `fixed-address` | Static (MAC-based) address assignment            |
+| Directive                    | Purpose                                        |
+|------------------------------|------------------------------------------------|
+| `default-lease-time`         | Lease duration (seconds) if client doesn't ask |
+| `max-lease-time`             | Maximum lease duration a client can request    |
+| `option routers`             | Default gateway address                        |
+| `option domain-name-servers` | DNS server addresses                           |
+| `subnet` + `range`           | Dynamic address pool                           |
+| `host` + `fixed-address`     | Static (MAC-based) address assignment          |
 
 ## Usage, tips and tricks
 

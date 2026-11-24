@@ -53,18 +53,18 @@ commit the XML file to version control so all team members share the same format
 
 ### Useful keyboard shortcuts
 
-| Shortcut          | Action                                 |
-|-------------------|----------------------------------------|
-| `Ctrl+Shift+T`    | Open type (class/interface) by name    |
-| `Ctrl+Shift+R`    | Open resource (file) by name           |
-| `Ctrl+O`          | Quick outline of current file          |
-| `Ctrl+E`          | Switch between open editors            |
-| `F3`              | Go to declaration                      |
-| `Alt+Shift+R`     | Rename (refactoring)                   |
-| `Ctrl+1`          | Quick fix (resolve errors/warnings)    |
-| `Ctrl+Shift+F`    | Format source code                     |
-| `Ctrl+Shift+O`    | Organize imports                       |
-| `Alt+Left/Right`  | Navigate back/forward in editor history|
+| Shortcut         | Action                                  |
+|------------------|-----------------------------------------|
+| `Ctrl+Shift+T`   | Open type (class/interface) by name     |
+| `Ctrl+Shift+R`   | Open resource (file) by name            |
+| `Ctrl+O`         | Quick outline of current file           |
+| `Ctrl+E`         | Switch between open editors             |
+| `F3`             | Go to declaration                       |
+| `Alt+Shift+R`    | Rename (refactoring)                    |
+| `Ctrl+1`         | Quick fix (resolve errors/warnings)     |
+| `Ctrl+Shift+F`   | Format source code                      |
+| `Ctrl+Shift+O`   | Organize imports                        |
+| `Alt+Left/Right` | Navigate back/forward in editor history |
 
 ### Running Python in Eclipse (PyDev)
 
@@ -76,8 +76,8 @@ http://www.pydev.org/updates
 
 ### Maven integration
 
-The M2Eclipse plugin (bundled in enterprise editions) provides Maven project import and build integration. Use
-**File → Import → Maven → Existing Maven Projects** to import a Maven project.
+The M2Eclipse plugin (bundled in enterprise editions) provides Maven project import and build integration. Use **File →
+Import → Maven → Existing Maven Projects** to import a Maven project.
 
 ## See also
 

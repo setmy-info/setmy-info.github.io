@@ -10,11 +10,11 @@ personal time management. Teams use it to make explicit, shared decisions about 
 
 ### Quadrants
 
-|                   | **High Impact**                           | **Medium Impact**              | **Low Impact**              |
-|-------------------|-------------------------------------------|--------------------------------|-----------------------------|
-| **Low Effort**    | Quick Wins — do first                     | Easy Gains — batch them        | Small extras — only if idle |
-| **Medium Effort** | Strategic Bets — plan and schedule        | Worth Considering — evaluate   | Maybe later — deprioritise  |
-| **High Effort**   | Big Projects — only if ROI is clear       | Doubtful — challenge the value | Time Wasters — drop/defer   |
+|                   | **High Impact**                     | **Medium Impact**              | **Low Impact**              |
+|-------------------|-------------------------------------|--------------------------------|-----------------------------|
+| **Low Effort**    | Quick Wins — do first               | Easy Gains — batch them        | Small extras — only if idle |
+| **Medium Effort** | Strategic Bets — plan and schedule  | Worth Considering — evaluate   | Maybe later — deprioritise  |
+| **High Effort**   | Big Projects — only if ROI is clear | Doubtful — challenge the value | Time Wasters — drop/defer   |
 
 * **Quick Wins** (high impact, low effort) — highest priority. Do these immediately. They deliver disproportionate
   value for the cost.
@@ -29,8 +29,8 @@ personal time management. Teams use it to make explicit, shared decisions about 
 
 1. Collect the candidate items (backlog tasks, initiatives, improvement ideas) on sticky notes or a shared board.
 2. For each item, the team scores two dimensions independently:
-   * **Effort** — 1 (trivial) to 5 (very large). Consider time, complexity, dependencies, and risk.
-   * **Impact** — 1 (negligible) to 5 (transformative). Consider business value, user benefit, or risk reduction.
+    * **Effort** — 1 (trivial) to 5 (very large). Consider time, complexity, dependencies, and risk.
+    * **Impact** — 1 (negligible) to 5 (transformative). Consider business value, user benefit, or risk reduction.
 3. Place items on the matrix grid based on their scores.
 4. Review placements together. Items close to quadrant borders often need discussion.
 5. Agree on the top Quick Wins and start there. Schedule Strategic Bets. Drop Time Wasters.

@@ -11,9 +11,12 @@ a Lisp that is 100% compatible with Erlang.
 LFE is not just "like" Erlang; it *is* Erlang in a Lisp syntax. Key points of its relationship include:
 
 * **BEAM VM**: LFE compiles directly to BEAM bytecode, just like Erlang.
-* **Full Interoperability**: You can call any Erlang function from LFE and any LFE function from Erlang with zero overhead.
-* **OTP Support**: LFE can use all OTP (Open Telecom Platform) behaviors like `gen_server`, `supervisor`, and `application`.
-* **No Performance Penalty**: Since it compiles to the same bytecode as Erlang, there is no runtime performance difference.
+* **Full Interoperability**: You can call any Erlang function from LFE and any LFE function from Erlang with zero
+  overhead.
+* **OTP Support**: LFE can use all OTP (Open Telecom Platform) behaviors like `gen_server`, `supervisor`, and
+  `application`.
+* **No Performance Penalty**: Since it compiles to the same bytecode as Erlang, there is no runtime performance
+  difference.
 * **Lisp-2**: LFE is a Lisp-2 (like Common Lisp), meaning it has separate namespaces for functions and variables.
 
 ## Installation

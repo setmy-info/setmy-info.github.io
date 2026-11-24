@@ -8,11 +8,11 @@ Raspberry Pi OS.
 
 Debian uses a three-branch model:
 
-| Branch    | Codename example | Description                                          |
-|-----------|------------------|------------------------------------------------------|
-| stable    | bookworm         | Thoroughly tested; recommended for production        |
-| testing   | trixie           | Future stable release in preparation                 |
-| unstable  | sid              | Bleeding edge; always called "sid"                   |
+| Branch   | Codename example | Description                                   |
+|----------|------------------|-----------------------------------------------|
+| stable   | bookworm         | Thoroughly tested; recommended for production |
+| testing  | trixie           | Future stable release in preparation          |
+| unstable | sid              | Bleeding edge; always called "sid"            |
 
 Current stable release codenames follow Toy Story character names (buster, bullseye, bookworm, trixie, …).
 

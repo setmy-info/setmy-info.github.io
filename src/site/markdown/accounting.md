@@ -22,8 +22,8 @@ Key accounting branches:
 ## Estonian accounting
 
 Estonian accounting is governed by the **Accounting Act (Raamatupidamise seadus)** and the Estonian Generally
-Accepted Accounting Principles (Estonian GAAP), published by the Accounting Standards Board
-(Raamatupidamise Toimkond, RTK). Larger companies may also prepare IFRS-compliant statements.
+Accepted Accounting Principles (Estonian GAAP), published by the Accounting Standards Board (Raamatupidamise Toimkond,
+RTK). Larger companies may also prepare IFRS-compliant statements.
 
 Key requirements for Estonian entities:
 

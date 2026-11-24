@@ -11,16 +11,16 @@ Text, Atom, and many others.
 
 Key properties:
 
-| Property                  | Values                             | Description                                        |
-|---------------------------|------------------------------------|----------------------------------------------------|
-| `indent_style`            | `space` or `tab`                   | Type of indentation                                |
-| `indent_size`             | integer (e.g. `4`)                 | Number of spaces per indent level                  |
-| `tab_width`               | integer                            | Width of a tab character (defaults to indent_size) |
-| `end_of_line`             | `lf`, `cr`, `crlf`                 | Line ending style                                  |
-| `charset`                 | `utf-8`, `latin1`, etc.            | File encoding                                      |
-| `trim_trailing_whitespace`| `true` or `false`                  | Remove trailing whitespace on save                 |
-| `insert_final_newline`    | `true` or `false`                  | Ensure file ends with a newline                    |
-| `max_line_length`         | integer or `off`                   | Soft line length limit                             |
+| Property                   | Values                  | Description                                        |
+|----------------------------|-------------------------|----------------------------------------------------|
+| `indent_style`             | `space` or `tab`        | Type of indentation                                |
+| `indent_size`              | integer (e.g. `4`)      | Number of spaces per indent level                  |
+| `tab_width`                | integer                 | Width of a tab character (defaults to indent_size) |
+| `end_of_line`              | `lf`, `cr`, `crlf`      | Line ending style                                  |
+| `charset`                  | `utf-8`, `latin1`, etc. | File encoding                                      |
+| `trim_trailing_whitespace` | `true` or `false`       | Remove trailing whitespace on save                 |
+| `insert_final_newline`     | `true` or `false`       | Ensure file ends with a newline                    |
+| `max_line_length`          | integer or `off`        | Soft line length limit                             |
 
 Wildcard patterns for section headers:
 

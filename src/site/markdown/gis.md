@@ -11,8 +11,8 @@ Key concepts:
 - **Vector data**: Discrete geometry objects — Point, LineString, Polygon, MultiPolygon. Stored as coordinates.
 - **Raster data**: Grid of cells (pixels) each holding a value (elevation, temperature, land cover).
 - **CRS (Coordinate Reference System)**: Defines how coordinates map to real-world locations.
-  - WGS84 / EPSG:4326 — geodetic (lat/lon degrees), used by GPS.
-  - Web Mercator / EPSG:3857 — projected (meters), used by web tile maps (OpenStreetMap, Google Maps).
+    - WGS84 / EPSG:4326 — geodetic (lat/lon degrees), used by GPS.
+    - Web Mercator / EPSG:3857 — projected (meters), used by web tile maps (OpenStreetMap, Google Maps).
 - **Geometry types**: Point, LineString, Polygon, GeometryCollection (OGC standard).
 - **WKT / WKB**: Well-Known Text / Binary — standard formats for geometry serialization.
 - **GeoJSON**: JSON encoding for geographic features widely used in web mapping.

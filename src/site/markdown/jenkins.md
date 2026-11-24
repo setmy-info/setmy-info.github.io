@@ -316,7 +316,7 @@ Deploy — deploy package to environment (**dev**, **testing**, **prelive**, **l
 
 Tagging — make tag for released (**tested/verified**, **published** and **deployed**) software into VCS.
 
-**NB!** These are just for quick developer setup, in production al need to be changed 
+**NB!** These are just for quick developer setup, in production al need to be changed
 
 ```
 admin : bf69e89292704227868d15617de7e802

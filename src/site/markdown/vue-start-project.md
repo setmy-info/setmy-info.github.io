@@ -85,40 +85,40 @@ my-app/
 
 **Routing and State:**
 
-| Package              | Purpose                                                              |
-|----------------------|----------------------------------------------------------------------|
-| `vue-router`         | Official router — maps URL paths to view components                  |
-| `pinia`              | Official state management — replaces Vuex in Vue 3                  |
+| Package      | Purpose                                             |
+|--------------|-----------------------------------------------------|
+| `vue-router` | Official router — maps URL paths to view components |
+| `pinia`      | Official state management — replaces Vuex in Vue 3  |
 
 **HTTP:**
 
-| Package              | Purpose                                                              |
-|----------------------|----------------------------------------------------------------------|
-| `axios`              | Promise-based HTTP client for calling REST APIs                     |
+| Package | Purpose                                         |
+|---------|-------------------------------------------------|
+| `axios` | Promise-based HTTP client for calling REST APIs |
 
 **Forms:**
 
-| Package              | Purpose                                                              |
-|----------------------|----------------------------------------------------------------------|
-| `vee-validate`       | Form validation library for Vue 3                                   |
-| `zod`                | Schema validation — pairs well with vee-validate for typed forms    |
-| `yup`                | Alternative schema validator for vee-validate                       |
+| Package        | Purpose                                                          |
+|----------------|------------------------------------------------------------------|
+| `vee-validate` | Form validation library for Vue 3                                |
+| `zod`          | Schema validation — pairs well with vee-validate for typed forms |
+| `yup`          | Alternative schema validator for vee-validate                    |
 
 **UI:**
 
-| Package                  | Purpose                                                          |
-|--------------------------|------------------------------------------------------------------|
-| `@vueuse/core`           | Collection of Vue composition utilities (scroll, storage, etc.)  |
-| `primevue`               | Full UI component library for Vue 3                              |
-| `naive-ui`               | Lightweight UI library with TypeScript-first design              |
+| Package        | Purpose                                                         |
+|----------------|-----------------------------------------------------------------|
+| `@vueuse/core` | Collection of Vue composition utilities (scroll, storage, etc.) |
+| `primevue`     | Full UI component library for Vue 3                             |
+| `naive-ui`     | Lightweight UI library with TypeScript-first design             |
 
 **Testing:**
 
-| Package              | Purpose                                                              |
-|----------------------|----------------------------------------------------------------------|
-| `vitest`             | Vite-native unit test runner — fast, compatible with Jest API        |
-| `@vue/test-utils`    | Official test utilities for mounting and interacting with components |
-| `playwright`         | End-to-end browser automation                                       |
+| Package           | Purpose                                                              |
+|-------------------|----------------------------------------------------------------------|
+| `vitest`          | Vite-native unit test runner — fast, compatible with Jest API        |
+| `@vue/test-utils` | Official test utilities for mounting and interacting with components |
+| `playwright`      | End-to-end browser automation                                        |
 
 ### Install Additional Packages
 

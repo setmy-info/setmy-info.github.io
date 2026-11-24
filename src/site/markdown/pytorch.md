@@ -7,6 +7,7 @@
 deep learning research and is increasingly used in production.
 
 Key components:
+
 * `torch` — tensor library with CUDA GPU acceleration.
 * `torch.nn` — neural network building blocks (layers, loss functions, containers).
 * `torch.optim` — optimizers (SGD, Adam, AdamW).
@@ -27,7 +28,8 @@ pip install torch torchvision torchaudio --extra-index-url https://download.pyto
 pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
 ```
 
-Always verify the correct install command for your CUDA version at [pytorch.org/get-started](https://pytorch.org/get-started/locally/).
+Always verify the correct install command for your CUDA version
+at [pytorch.org/get-started](https://pytorch.org/get-started/locally/).
 
 ### Debian / Ubuntu — CPU only
 

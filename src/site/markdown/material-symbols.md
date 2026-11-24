@@ -16,12 +16,12 @@ attributes. They are the successor to Material Icons and are designed to integra
 
 ### Variable Font Axes
 
-| Axis | Na me | R     ange | Description |
+| Axis | Na me | R ange | Description |
 |------|--------------------|-------------|
-| **FILL**  | Fill | 0  or 1 | 0 for default (outline), 1 for filled. |
-| **wght**  | Weight |  100 to 700 | Adjust stroke thickness. |
-| **GRAD**  | Grade |  -25 to 200 | Affects stroke thickness without changing icon size. |
-| **opsz**  | Optical  Size | 20 to 48 | Optimizes appearance for different display sizes. |
+| **FILL**  | Fill | 0 or 1 | 0 for default (outline), 1 for filled. |
+| **wght**  | Weight | 100 to 700 | Adjust stroke thickness. |
+| **GRAD**  | Grade | -25 to 200 | Affects stroke thickness without changing icon size. |
+| **opsz**  | Optical Size | 20 to 48 | Optimizes appearance for different display sizes. |
 
 ### Icon Styles
 

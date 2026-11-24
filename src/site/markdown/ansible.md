@@ -136,15 +136,15 @@ ansible dbservers -m dnf -a "name=postgresql state=present" --become
 
 ### Common modules
 
-| Module                  | Purpose                                        |
-|-------------------------|------------------------------------------------|
-| `ansible.builtin.dnf`   | Manage packages on RPM-based distros           |
-| `ansible.builtin.apt`   | Manage packages on Debian-based distros        |
-| `ansible.builtin.copy`  | Copy files to remote hosts                     |
-| `ansible.builtin.template` | Render Jinja2 templates to remote hosts     |
-| `ansible.builtin.service` | Start, stop, enable systemd services         |
-| `ansible.builtin.user`  | Create and manage user accounts                |
-| `ansible.builtin.file`  | Manage files, directories, and symlinks        |
+| Module                     | Purpose                                 |
+|----------------------------|-----------------------------------------|
+| `ansible.builtin.dnf`      | Manage packages on RPM-based distros    |
+| `ansible.builtin.apt`      | Manage packages on Debian-based distros |
+| `ansible.builtin.copy`     | Copy files to remote hosts              |
+| `ansible.builtin.template` | Render Jinja2 templates to remote hosts |
+| `ansible.builtin.service`  | Start, stop, enable systemd services    |
+| `ansible.builtin.user`     | Create and manage user accounts         |
+| `ansible.builtin.file`     | Manage files, directories, and symlinks |
 
 ## See also
 

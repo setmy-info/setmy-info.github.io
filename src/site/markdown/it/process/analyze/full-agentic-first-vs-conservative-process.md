@@ -62,8 +62,8 @@ integrates AI reasoning into traditional orchestration frameworks, ensuring that
 workflow engine and policy controls.
 
 It is a conservative, symbiotic approach that operates on the principle of restricted symbiosis—where the agent is a
-collaborator within a strictly defined, sandboxed environment, and its ability to interact with the external world (
-e.g., VCS, internet) is gated by specialized, non-AI tools.
+collaborator within a strictly defined, sandboxed environment, and its ability to interact with the external world
+(e.g., VCS, internet) is gated by specialized, non-AI tools.
 
 The HAG model addresses the **Trust Paradox**—*If we don't trust the agent, why does it control the system?*—by
 separating reasoning from execution authority.
@@ -117,8 +117,8 @@ The following topics are crucial for documenting the Hybrid Agent Governance (HA
 - **Trust Boundaries:** Defining where the human, agent, and tools operate and their respective permissions.
 - **Security Controls:** Implementing zero-trust architectures, sandboxing, and restricted network access.
 - **Validation Frameworks:** How to verify high-volume agent outputs without overwhelming human reviewers.
-- **Data Privacy & Compliance:** Preventing data exfiltration (e.g., code leakage) and meeting regulatory standards (
-  PCI-DSS, SOC2).
+- **Data Privacy & Compliance:** Preventing data exfiltration (e.g., code leakage) and meeting regulatory standards
+  (PCI-DSS, SOC2).
 - **Workflow Orchestration:** Comparing conservative vs. autonomous execution engines (e.g., Argo Workflows).
 
 ## Strategic Value: Why HAG?

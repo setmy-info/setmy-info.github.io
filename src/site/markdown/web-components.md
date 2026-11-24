@@ -6,7 +6,8 @@ Web Components is a suite of browser standards that allow developers to create r
 without any framework dependency. The four core standards are:
 
 * **Custom Elements**: define new HTML elements with their own behaviour using `customElements.define()`.
-* **Shadow DOM**: attach an encapsulated DOM tree to an element, isolating its styles and structure from the main document.
+* **Shadow DOM**: attach an encapsulated DOM tree to an element, isolating its styles and structure from the main
+  document.
 * **HTML Templates**: declare inert markup with `<template>` that is not rendered until cloned and attached.
 * **ES Modules**: load component scripts as standard JavaScript modules (`type="module"`).
 

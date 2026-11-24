@@ -7,6 +7,7 @@ developed by the Mozilla Foundation (and the MZLA Technologies Corporation subsi
 Windows.
 
 Key features:
+
 * IMAP and POP3 email account support with offline mode.
 * Built-in **OpenPGP** email encryption and signing (since Thunderbird 78, using the RNP library — no Enigmail needed).
 * **Calendar** via the built-in Lightning/Calendar extension.

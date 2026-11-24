@@ -17,16 +17,16 @@ Key conventions from the POSIX and Unix tradition:
 
 ### Common option conventions
 
-| Option         | Conventional meaning                    |
-|----------------|-----------------------------------------|
-| `-h` / `--help`    | Show help and exit                  |
-| `-v` / `--verbose` | Increase output verbosity           |
-| `-q` / `--quiet`   | Suppress non-error output           |
-| `-V` / `--version` | Print version and exit              |
-| `-o` / `--output`  | Specify output file or directory    |
-| `-f` / `--force`   | Skip safety checks / overwrite      |
-| `-n` / `--dry-run` | Show what would be done without doing it |
-| `-r` / `-R` / `--recursive` | Recurse into subdirectories |
+| Option                      | Conventional meaning                     |
+|-----------------------------|------------------------------------------|
+| `-h` / `--help`             | Show help and exit                       |
+| `-v` / `--verbose`          | Increase output verbosity                |
+| `-q` / `--quiet`            | Suppress non-error output                |
+| `-V` / `--version`          | Print version and exit                   |
+| `-o` / `--output`           | Specify output file or directory         |
+| `-f` / `--force`            | Skip safety checks / overwrite           |
+| `-n` / `--dry-run`          | Show what would be done without doing it |
+| `-r` / `-R` / `--recursive` | Recurse into subdirectories              |
 
 ## Configuration
 

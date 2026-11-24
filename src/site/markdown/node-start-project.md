@@ -88,27 +88,27 @@ These packages are commonly added when starting a new Node.js project. Understan
 
 **Testing:**
 
-| Package        | Purpose                                                              |
-|----------------|----------------------------------------------------------------------|
-| `mocha`        | Test framework — discovers and runs test suites                      |
-| `chai`         | Assertion library — expressive `expect`/`assert`/`should` interface  |
-| `sinon`        | Test spies, stubs, and mocks for isolating units under test          |
-| `c8` / `nyc`   | Code coverage — measures which lines are exercised by tests          |
+| Package      | Purpose                                                             |
+|--------------|---------------------------------------------------------------------|
+| `mocha`      | Test framework — discovers and runs test suites                     |
+| `chai`       | Assertion library — expressive `expect`/`assert`/`should` interface |
+| `sinon`      | Test spies, stubs, and mocks for isolating units under test         |
+| `c8` / `nyc` | Code coverage — measures which lines are exercised by tests         |
 
 **HTTP / API:**
 
-| Package    | Purpose                                                                  |
-|------------|--------------------------------------------------------------------------|
-| `express`  | Minimal, flexible web framework for building REST APIs and web apps      |
-| `fastify`  | Fast, low-overhead web framework — good alternative to Express           |
-| `axios`    | Promise-based HTTP client for calling external REST APIs                 |
+| Package   | Purpose                                                             |
+|-----------|---------------------------------------------------------------------|
+| `express` | Minimal, flexible web framework for building REST APIs and web apps |
+| `fastify` | Fast, low-overhead web framework — good alternative to Express      |
+| `axios`   | Promise-based HTTP client for calling external REST APIs            |
 
 **Utilities:**
 
 | Package              | Purpose                                                          |
 |----------------------|------------------------------------------------------------------|
 | `lodash`             | Utilities for common operations on arrays, objects, and strings  |
-| `uuid`               | Generates RFC-compliant UUIDs (v4 random, v5 namespace-based)   |
+| `uuid`               | Generates RFC-compliant UUIDs (v4 random, v5 namespace-based)    |
 | `dayjs` / `date-fns` | Immutable date manipulation — lightweight alternatives to Moment |
 | `winston` / `pino`   | Structured logging with configurable transports and log levels   |
 

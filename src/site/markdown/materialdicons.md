@@ -92,12 +92,12 @@ Import `MatIconModule` in your Angular module or standalone component.
 
 ### SVG vs font trade-offs
 
-| Aspect       | Web font                        | SVG                                  |
-|--------------|---------------------------------|--------------------------------------|
-| Setup        | Single CDN link                 | Import individual SVG files          |
-| Performance  | One HTTP request for all icons  | Only requested icons are loaded      |
-| Styling      | CSS color/size via font rules   | Full SVG styling and animation       |
-| Accessibility| Needs `aria-hidden` + labels    | Can embed `<title>` directly         |
+| Aspect        | Web font                       | SVG                             |
+|---------------|--------------------------------|---------------------------------|
+| Setup         | Single CDN link                | Import individual SVG files     |
+| Performance   | One HTTP request for all icons | Only requested icons are loaded |
+| Styling       | CSS color/size via font rules  | Full SVG styling and animation  |
+| Accessibility | Needs `aria-hidden` + labels   | Can embed `<title>` directly    |
 
 Prefer SVG imports in performance-critical or offline-first applications. Prefer the web font for rapid prototyping
 or when you need the full icon set available without additional build configuration.

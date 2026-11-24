@@ -10,7 +10,8 @@ to prompts, an AI agent can reason, plan, and execute actions using external too
 
 ### How it works
 
-AI agents typically operate in a loop, such as the [RALPH Loop](ralph-loop.md) or the **Reasoning-Action (ReAct)** cycle:
+AI agents typically operate in a loop, such as the [RALPH Loop](ralph-loop.md) or the **Reasoning-Action (ReAct)**
+cycle:
 
 1. **Perception:** The agent receives a task or environment state (input/prompt).
 2. **Reasoning:** The agent analyzes the task, breaks it down into sub-tasks, and decides what to do next.

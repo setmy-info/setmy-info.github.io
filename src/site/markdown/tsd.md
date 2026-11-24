@@ -13,14 +13,14 @@ following the payment month** (e.g., payments made in January must be reported b
 
 The TSD declaration consists of a main form and several annexes (INF sheets):
 
-| Annex  | Content                                                                       |
-|--------|-------------------------------------------------------------------------------|
-| INF 1  | Wages, salaries, and other employment income; income tax and social tax       |
-| INF 2  | Fringe benefits (erisoodustused) and associated taxes                         |
-| INF 3  | Payments to non-residents                                                     |
-| INF 4  | Dividends paid to residents                                                   |
-| INF 5  | Other income paid to residents (e.g., service fees, rent)                     |
-| INF 6  | Payments under contracts for services (võlaõiguslik leping)                   |
+| Annex | Content                                                                 |
+|-------|-------------------------------------------------------------------------|
+| INF 1 | Wages, salaries, and other employment income; income tax and social tax |
+| INF 2 | Fringe benefits (erisoodustused) and associated taxes                   |
+| INF 3 | Payments to non-residents                                               |
+| INF 4 | Dividends paid to residents                                             |
+| INF 5 | Other income paid to residents (e.g., service fees, rent)               |
+| INF 6 | Payments under contracts for services (võlaõiguslik leping)             |
 
 ### Taxes reported in TSD
 

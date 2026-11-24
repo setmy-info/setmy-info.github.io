@@ -50,16 +50,16 @@ Commonly used annotations: `@Getter`, `@Setter`, `@Builder`, `@Data`, `@Required
 
 ### Common annotations
 
-| Annotation              | What it generates                                      |
-|-------------------------|--------------------------------------------------------|
-| `@Data`                 | `@Getter` + `@Setter` + `@ToString` + `@EqualsAndHashCode` + `@RequiredArgsConstructor` |
-| `@Builder`              | A builder pattern class with fluent API                |
-| `@Getter` / `@Setter`   | Getters and/or setters for fields                      |
-| `@Slf4j`                | A `log` field backed by SLF4J logger                   |
-| `@NoArgsConstructor`    | No-argument constructor                                |
-| `@AllArgsConstructor`   | Constructor with all fields                            |
-| `@RequiredArgsConstructor` | Constructor for `final` and `@NonNull` fields       |
-| `@Value`                | Immutable class: all fields `final`, no setters        |
+| Annotation                 | What it generates                                                                       |
+|----------------------------|-----------------------------------------------------------------------------------------|
+| `@Data`                    | `@Getter` + `@Setter` + `@ToString` + `@EqualsAndHashCode` + `@RequiredArgsConstructor` |
+| `@Builder`                 | A builder pattern class with fluent API                                                 |
+| `@Getter` / `@Setter`      | Getters and/or setters for fields                                                       |
+| `@Slf4j`                   | A `log` field backed by SLF4J logger                                                    |
+| `@NoArgsConstructor`       | No-argument constructor                                                                 |
+| `@AllArgsConstructor`      | Constructor with all fields                                                             |
+| `@RequiredArgsConstructor` | Constructor for `final` and `@NonNull` fields                                           |
+| `@Value`                   | Immutable class: all fields `final`, no setters                                         |
 
 ## Usage, tips and tricks
 

@@ -166,14 +166,14 @@ GOBIN=$(go env GOPATH)/bin
 
 ### Common Packages and Their Purpose
 
-| Package                     | Purpose                                                          |
-|-----------------------------|------------------------------------------------------------------|
-| `github.com/spf13/cobra`    | CLI framework — commands, flags, subcommands                     |
-| `github.com/gin-gonic/gin`  | HTTP web framework — routing, middleware, JSON binding           |
-| `go.uber.org/zap`           | Structured, leveled, high-performance logging                    |
-| `github.com/stretchr/testify` | Testing assertions and mocks                                   |
-| `github.com/joho/godotenv`  | Load `.env` files into environment variables                     |
-| `gorm.io/gorm`              | ORM for SQL databases                                            |
+| Package                       | Purpose                                                |
+|-------------------------------|--------------------------------------------------------|
+| `github.com/spf13/cobra`      | CLI framework — commands, flags, subcommands           |
+| `github.com/gin-gonic/gin`    | HTTP web framework — routing, middleware, JSON binding |
+| `go.uber.org/zap`             | Structured, leveled, high-performance logging          |
+| `github.com/stretchr/testify` | Testing assertions and mocks                           |
+| `github.com/joho/godotenv`    | Load `.env` files into environment variables           |
+| `gorm.io/gorm`                | ORM for SQL databases                                  |
 
 ### Writing Tests
 

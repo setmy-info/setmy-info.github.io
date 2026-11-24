@@ -10,12 +10,12 @@ centrally and client nodes contain no persistent local state.
 
 Core technologies:
 
-| Technology | Role                                                              |
-|------------|-------------------------------------------------------------------|
-| PXE        | Pre-eXecution Environment — firmware-level network boot protocol  |
-| TFTP       | Delivers the initial bootloader (`pxelinux.0`) and kernel images  |
-| DHCP       | Assigns an IP address and points to the TFTP server               |
-| NFS        | Serves the root filesystem read-only (and writable overlays)      |
+| Technology | Role                                                             |
+|------------|------------------------------------------------------------------|
+| PXE        | Pre-eXecution Environment — firmware-level network boot protocol |
+| TFTP       | Delivers the initial bootloader (`pxelinux.0`) and kernel images |
+| DHCP       | Assigns an IP address and points to the TFTP server              |
+| NFS        | Serves the root filesystem read-only (and writable overlays)     |
 
 ## Installation
 

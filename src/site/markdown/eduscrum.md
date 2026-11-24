@@ -8,11 +8,11 @@ students managing their own learning process.
 
 ### Key Roles
 
-| Role                 | Scrum equivalent    | Responsibility                                                        |
-|----------------------|---------------------|-----------------------------------------------------------------------|
-| Teacher              | Product Owner       | Defines learning goals, sets the Product Backlog, accepts results     |
-| Student Scrum Master | Scrum Master        | Facilitates team process, removes impediments, coaches the team       |
-| Student Team         | Development Team    | Self-organises to achieve the Sprint goal (learning objective)        |
+| Role                 | Scrum equivalent | Responsibility                                                    |
+|----------------------|------------------|-------------------------------------------------------------------|
+| Teacher              | Product Owner    | Defines learning goals, sets the Product Backlog, accepts results |
+| Student Scrum Master | Scrum Master     | Facilitates team process, removes impediments, coaches the team   |
+| Student Team         | Development Team | Self-organises to achieve the Sprint goal (learning objective)    |
 
 ### Artifacts
 
@@ -21,12 +21,12 @@ students managing their own learning process.
 
 ### Events
 
-| Event            | Purpose                                                                |
-|------------------|------------------------------------------------------------------------|
-| Sprint Planning  | Team selects tasks from the Team Card for the upcoming Sprint          |
-| Daily Standup    | Short daily check-in on progress, plans, and blockers                  |
-| Sprint Review    | Team demonstrates results to the teacher/Product Owner                 |
-| Retrospective    | Team reflects on collaboration, process, and what to improve next time |
+| Event           | Purpose                                                                |
+|-----------------|------------------------------------------------------------------------|
+| Sprint Planning | Team selects tasks from the Team Card for the upcoming Sprint          |
+| Daily Standup   | Short daily check-in on progress, plans, and blockers                  |
+| Sprint Review   | Team demonstrates results to the teacher/Product Owner                 |
+| Retrospective   | Team reflects on collaboration, process, and what to improve next time |
 
 ### Differences from Regular Scrum
 

@@ -98,38 +98,38 @@ my-app/
 
 **UI and Styling:**
 
-| Package             | Purpose                                                             |
-|---------------------|---------------------------------------------------------------------|
-| `@angular/material` | Google Material Design component library for Angular               |
-| `@angular/cdk`      | Component Dev Kit — layout, accessibility, drag-and-drop           |
-| `less` / `sass`     | CSS preprocessors for component stylesheets                        |
+| Package             | Purpose                                                  |
+|---------------------|----------------------------------------------------------|
+| `@angular/material` | Google Material Design component library for Angular     |
+| `@angular/cdk`      | Component Dev Kit — layout, accessibility, drag-and-drop |
+| `less` / `sass`     | CSS preprocessors for component stylesheets              |
 
 **HTTP and State:**
 
-| Package         | Purpose                                                             |
-|-----------------|---------------------------------------------------------------------|
-| `@angular/common`| Built-in — `HttpClientModule`, pipes, directives                   |
-| `@ngrx/store`   | Redux-style state management for Angular                           |
-| `@ngrx/effects` | Side-effect handling for NgRx (HTTP calls, etc.)                   |
+| Package           | Purpose                                          |
+|-------------------|--------------------------------------------------|
+| `@angular/common` | Built-in — `HttpClientModule`, pipes, directives |
+| `@ngrx/store`     | Redux-style state management for Angular         |
+| `@ngrx/effects`   | Side-effect handling for NgRx (HTTP calls, etc.) |
 
 **Testing:**
 
-| Package                   | Purpose                                                        |
-|---------------------------|----------------------------------------------------------------|
-| `jasmine-core`            | Default unit test framework (bundled by Angular CLI)           |
-| `karma`                   | Test runner that executes Jasmine tests in a browser           |
-| `@wdio/jasmine-framework` | Jasmine adapter for WebdriverIO end-to-end tests               |
-| `@wdio/local-runner`      | Runs WDIO tests locally with auto-managed browser drivers      |
-| `@wdio/schematics`        | Adds WDIO config to Angular projects via `ng add`              |
-| `@wdio/spec-reporter`     | Human-readable spec output for WDIO test runs                  |
+| Package                   | Purpose                                                   |
+|---------------------------|-----------------------------------------------------------|
+| `jasmine-core`            | Default unit test framework (bundled by Angular CLI)      |
+| `karma`                   | Test runner that executes Jasmine tests in a browser      |
+| `@wdio/jasmine-framework` | Jasmine adapter for WebdriverIO end-to-end tests          |
+| `@wdio/local-runner`      | Runs WDIO tests locally with auto-managed browser drivers |
+| `@wdio/schematics`        | Adds WDIO config to Angular projects via `ng add`         |
+| `@wdio/spec-reporter`     | Human-readable spec output for WDIO test runs             |
 
 **Build and Quality:**
 
-| Package        | Purpose                                                               |
-|----------------|-----------------------------------------------------------------------|
-| `@angular/cli` | CLI for generating code, building, testing, and serving              |
-| `typescript`   | TypeScript compiler (bundled by Angular CLI)                          |
-| `eslint`       | Linter — replaces TSLint in Angular 12+                               |
+| Package        | Purpose                                                 |
+|----------------|---------------------------------------------------------|
+| `@angular/cli` | CLI for generating code, building, testing, and serving |
+| `typescript`   | TypeScript compiler (bundled by Angular CLI)            |
+| `eslint`       | Linter — replaces TSLint in Angular 12+                 |
 
 ### Install Additional Packages
 

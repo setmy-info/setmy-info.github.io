@@ -8,12 +8,12 @@ cloud service (WSO2 Choreo).
 
 ### Main Products
 
-| Product                  | Purpose                                                                 |
-|--------------------------|-------------------------------------------------------------------------|
-| WSO2 API Manager         | API gateway, developer portal, analytics, lifecycle management          |
-| WSO2 Identity Server     | IAM — OAuth2, OIDC, SAML 2.0, MFA, user federation (LDAP/AD)          |
-| WSO2 Micro Integrator    | ESB/integration — mediation, connectors, message transformation         |
-| WSO2 Streaming Integrator| Real-time data processing and streaming analytics                       |
+| Product                   | Purpose                                                         |
+|---------------------------|-----------------------------------------------------------------|
+| WSO2 API Manager          | API gateway, developer portal, analytics, lifecycle management  |
+| WSO2 Identity Server      | IAM — OAuth2, OIDC, SAML 2.0, MFA, user federation (LDAP/AD)    |
+| WSO2 Micro Integrator     | ESB/integration — mediation, connectors, message transformation |
+| WSO2 Streaming Integrator | Real-time data processing and streaming analytics               |
 
 WSO2 API Manager and Identity Server are the most commonly deployed products. The platform can act as an OAuth2
 authorization server and OIDC provider for securing microservices and SPAs.
@@ -52,6 +52,7 @@ cd wso2is-7.x.x/bin
 ```
 
 Default ports:
+
 * HTTPS management console: `9443`
 * HTTP offset allows running multiple instances; edit `[server]` `offset` in `deployment.toml`.
 
@@ -93,6 +94,7 @@ certificate.
 Browse to `https://localhost:9443/carbon` and log in with `admin` / `admin` (change immediately).
 
 For API Manager publisher and developer portal:
+
 * Publisher: `https://localhost:9443/publisher`
 * Developer Portal: `https://localhost:9443/devportal`
 

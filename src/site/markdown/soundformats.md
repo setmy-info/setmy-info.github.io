@@ -11,17 +11,17 @@ Audio file formats are divided into two broad categories: **lossless** and **los
 
 ### Common audio formats
 
-| Format        | Type    | Container | Notes                                                             |
-|---------------|---------|-----------|-------------------------------------------------------------------|
-| FLAC          | Lossless | .flac    | Free Lossless Audio Codec. Open standard. Widely supported.       |
-| WAV           | Lossless | .wav     | Uncompressed PCM. Large files. Universal support.                 |
-| AIFF          | Lossless | .aiff    | Apple equivalent of WAV. Uncompressed PCM.                        |
-| ALAC          | Lossless | .m4a     | Apple Lossless Audio Codec. Inside MP4 container.                 |
-| MP3           | Lossy   | .mp3     | MPEG-1 Audio Layer III. Ubiquitous. Patent-expired.               |
-| AAC           | Lossy   | .m4a/.aac| Advanced Audio Coding. Better quality than MP3 at same bitrate.   |
-| OGG Vorbis    | Lossy   | .ogg     | Open standard lossy codec. Good quality-to-size ratio.            |
-| Opus          | Lossy   | .opus    | Modern open codec. Excellent at low bitrates. Preferred for VoIP. |
-| WMA           | Lossy   | .wma     | Windows Media Audio. Microsoft proprietary.                       |
+| Format     | Type     | Container | Notes                                                             |
+|------------|----------|-----------|-------------------------------------------------------------------|
+| FLAC       | Lossless | .flac     | Free Lossless Audio Codec. Open standard. Widely supported.       |
+| WAV        | Lossless | .wav      | Uncompressed PCM. Large files. Universal support.                 |
+| AIFF       | Lossless | .aiff     | Apple equivalent of WAV. Uncompressed PCM.                        |
+| ALAC       | Lossless | .m4a      | Apple Lossless Audio Codec. Inside MP4 container.                 |
+| MP3        | Lossy    | .mp3      | MPEG-1 Audio Layer III. Ubiquitous. Patent-expired.               |
+| AAC        | Lossy    | .m4a/.aac | Advanced Audio Coding. Better quality than MP3 at same bitrate.   |
+| OGG Vorbis | Lossy    | .ogg      | Open standard lossy codec. Good quality-to-size ratio.            |
+| Opus       | Lossy    | .opus     | Modern open codec. Excellent at low bitrates. Preferred for VoIP. |
+| WMA        | Lossy    | .wma      | Windows Media Audio. Microsoft proprietary.                       |
 
 ### Container vs codec
 
@@ -31,12 +31,12 @@ container and codec are not always the same thing.
 
 ### Typical bitrate guidance (lossy)
 
-| Quality level | MP3        | AAC        | Opus       |
-|---------------|------------|------------|------------|
-| Low           | 64–96 kbps | 48–80 kbps | 32–48 kbps |
-| Standard      | 128 kbps   | 96–128 kbps| 64–96 kbps |
-| High          | 192 kbps   | 160 kbps   | 128 kbps   |
-| Transparent   | 320 kbps   | 256 kbps   | 160 kbps   |
+| Quality level | MP3        | AAC         | Opus       |
+|---------------|------------|-------------|------------|
+| Low           | 64–96 kbps | 48–80 kbps  | 32–48 kbps |
+| Standard      | 128 kbps   | 96–128 kbps | 64–96 kbps |
+| High          | 192 kbps   | 160 kbps    | 128 kbps   |
+| Transparent   | 320 kbps   | 256 kbps    | 160 kbps   |
 
 ## Usage, tips and tricks
 

@@ -25,13 +25,13 @@ of work in progress, and continuously improve flow.
 
 ### Kanban vs Scrum
 
-| Aspect          | Kanban                              | Scrum                            |
-|-----------------|-------------------------------------|----------------------------------|
-| Cadence         | Continuous flow, no fixed sprints   | Fixed-length Sprints (1–4 weeks) |
-| Commitment      | No iteration commitment             | Sprint commitment                |
-| Roles           | No prescribed roles                 | PO, SM, Dev Team                 |
-| Change          | Can change priorities at any time   | Changes discouraged mid-Sprint   |
-| Best for        | Operations, support, ongoing work   | Feature development, new products|
+| Aspect     | Kanban                            | Scrum                             |
+|------------|-----------------------------------|-----------------------------------|
+| Cadence    | Continuous flow, no fixed sprints | Fixed-length Sprints (1–4 weeks)  |
+| Commitment | No iteration commitment           | Sprint commitment                 |
+| Roles      | No prescribed roles               | PO, SM, Dev Team                  |
+| Change     | Can change priorities at any time | Changes discouraged mid-Sprint    |
+| Best for   | Operations, support, ongoing work | Feature development, new products |
 
 ## Usage, tips and tricks
 

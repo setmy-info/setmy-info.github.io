@@ -41,18 +41,18 @@ application/x-java-jnlp-file
 
 Key JNLP elements:
 
-| Element | Purpose |
-|---------|---------|
-| `codebase` | Base URL for JAR and resource downloads |
-| `<information>` | Title, vendor, description, shortcut options |
-| `<resources>` | Java version requirement and JARs to download |
-| `<applet-desc>` / `<application-desc>` | Entry point class name and window dimensions |
-| `<update check="...">` | Whether to check for updates (always, timeout, background) |
+| Element                                | Purpose                                                    |
+|----------------------------------------|------------------------------------------------------------|
+| `codebase`                             | Base URL for JAR and resource downloads                    |
+| `<information>`                        | Title, vendor, description, shortcut options               |
+| `<resources>`                          | Java version requirement and JARs to download              |
+| `<applet-desc>` / `<application-desc>` | Entry point class name and window dimensions               |
+| `<update check="...">`                 | Whether to check for updates (always, timeout, background) |
 
 ## Usage, tips and tricks
 
-Serve the `.jnlp` file from a web server with the correct MIME type
-(`application/x-java-jnlp-file`). Many web servers require manual MIME type registration.
+Serve the `.jnlp` file from a web server with the correct MIME type (`application/x-java-jnlp-file`). Many web servers
+require manual MIME type registration.
 
 For running JNLP files on modern Java (11+), install OpenWebStart and associate `.jnlp` files with it:
 

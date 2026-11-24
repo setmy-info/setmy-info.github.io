@@ -49,16 +49,16 @@ Result/Either for error handling, IO for side effects).
 
 ### Language Support
 
-| Language   | FP Level     | Notes                                               |
-|------------|--------------|-----------------------------------------------------|
-| Haskell    | Pure FP      | Purely functional, lazy evaluation, strong types    |
-| Clojure    | FP-first     | Lisp dialect on JVM, persistent data structures     |
-| Erlang     | FP-first     | Actor model, fault-tolerant distributed systems     |
-| Scala      | Hybrid       | OOP + FP on JVM, Cats/ZIO ecosystem                 |
-| F#         | Hybrid       | FP-first on .NET                                    |
-| JavaScript | Partial FP   | First-class functions, but mutable by default       |
-| Python     | Partial FP   | map/filter/reduce, lambdas, functools               |
-| Java       | Partial FP   | Streams API, Optional, lambdas since Java 8         |
+| Language   | FP Level   | Notes                                            |
+|------------|------------|--------------------------------------------------|
+| Haskell    | Pure FP    | Purely functional, lazy evaluation, strong types |
+| Clojure    | FP-first   | Lisp dialect on JVM, persistent data structures  |
+| Erlang     | FP-first   | Actor model, fault-tolerant distributed systems  |
+| Scala      | Hybrid     | OOP + FP on JVM, Cats/ZIO ecosystem              |
+| F#         | Hybrid     | FP-first on .NET                                 |
+| JavaScript | Partial FP | First-class functions, but mutable by default    |
+| Python     | Partial FP | map/filter/reduce, lambdas, functools            |
+| Java       | Partial FP | Streams API, Optional, lambdas since Java 8      |
 
 ## Usage, tips and tricks
 

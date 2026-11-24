@@ -15,17 +15,17 @@ developers, and programming languages. The namespace URI is `http://usefulinc.co
 
 Key DOAP properties:
 
-| Property           | Purpose                                        |
-|--------------------|------------------------------------------------|
-| `doap:name`        | Project name                                   |
-| `doap:homepage`    | Project homepage URL                           |
-| `doap:description` | Short description of the project               |
-| `doap:release`     | A specific release version                     |
-| `doap:Version`     | Version string within a release                |
-| `doap:developer`   | Developer (foaf:Person) contributing to project|
-| `doap:license`     | License URI (e.g. Apache 2.0, MIT)             |
-| `doap:repository`  | Source repository reference                    |
-| `doap:programming-language` | Implementation language              |
+| Property                    | Purpose                                         |
+|-----------------------------|-------------------------------------------------|
+| `doap:name`                 | Project name                                    |
+| `doap:homepage`             | Project homepage URL                            |
+| `doap:description`          | Short description of the project                |
+| `doap:release`              | A specific release version                      |
+| `doap:Version`              | Version string within a release                 |
+| `doap:developer`            | Developer (foaf:Person) contributing to project |
+| `doap:license`              | License URI (e.g. Apache 2.0, MIT)              |
+| `doap:repository`           | Source repository reference                     |
+| `doap:programming-language` | Implementation language                         |
 
 ## Usage, tips and tricks
 

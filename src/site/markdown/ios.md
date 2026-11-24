@@ -1,7 +1,7 @@
 # iOS Development
 
-iOS development within the SMI ecosystem follows the "PWA First" strategy, but utilizes native shells (
-Capacitor/Cordova) or pure native code (Swift) when platform-specific limitations are encountered.
+iOS development within the SMI ecosystem follows the "PWA First" strategy, but utilizes native shells
+(Capacitor/Cordova) or pure native code (Swift) when platform-specific limitations are encountered.
 
 ## Information
 

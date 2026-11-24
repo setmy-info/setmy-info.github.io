@@ -48,25 +48,25 @@ pip install crewai crewai-tools
 
 The fastest way to start a new `CrewAI` project is using the CLI.
 
-1.  **Create a new project**:
-    ```bash
-    crewai create crew my_cool_crew
-    ```
-2.  **Install dependencies**:
-    ```bash
-    cd my_cool_crew
-    crewai install
-    ```
-3.  **Configure environment**:
-    Update the `.env` file with your LLM API keys:
-    ```env
-    OPENAI_API_KEY=sk-...
-    ```
+1. **Create a new project**:
+   ```bash
+   crewai create crew my_cool_crew
+   ```
+2. **Install dependencies**:
+   ```bash
+   cd my_cool_crew
+   crewai install
+   ```
+3. **Configure environment**:
+   Update the `.env` file with your LLM API keys:
+   ```env
+   OPENAI_API_KEY=sk-...
+   ```
 
-4.  **Run the crew**:
-    ```bash
-    crewai run
-    ```
+4. **Run the crew**:
+   ```bash
+   crewai run
+   ```
 
 ## Setup with Docker for Developer
 
@@ -123,6 +123,7 @@ print(result)
 ```
 
 ### Tips
+
 * **Backstories**: The more detailed the backstory, the better the agent performs.
 * **Hierarchical Process**: Use a Manager agent for complex projects with many agents.
 * **Local Models**: Use `Ollama` with `CrewAI` by setting the `base_url` or using the `LLM` class.

@@ -17,14 +17,14 @@ in May 2021. It is the underlying transport layer for **HTTP/3**, replacing TCP+
 
 ### Comparison with TCP+TLS
 
-| Aspect                     | TCP + TLS 1.3           | QUIC                          |
-|----------------------------|-------------------------|-------------------------------|
-| Handshake round trips      | 2 RTT (1 RTT with TLS)  | 1 RTT (0 RTT for resumption)  |
-| Head-of-line blocking      | Yes (per connection)    | No (per stream only)          |
-| Encryption                 | Layered (TLS on TCP)    | Integral                      |
-| Connection migration        | No                      | Yes (connection ID-based)     |
-| Kernel protocol stack      | Yes                     | User space (mostly)           |
-| CPU overhead               | Low                     | Higher (user-space processing)|
+| Aspect                | TCP + TLS 1.3          | QUIC                           |
+|-----------------------|------------------------|--------------------------------|
+| Handshake round trips | 2 RTT (1 RTT with TLS) | 1 RTT (0 RTT for resumption)   |
+| Head-of-line blocking | Yes (per connection)   | No (per stream only)           |
+| Encryption            | Layered (TLS on TCP)   | Integral                       |
+| Connection migration  | No                     | Yes (connection ID-based)      |
+| Kernel protocol stack | Yes                    | User space (mostly)            |
+| CPU overhead          | Low                    | Higher (user-space processing) |
 
 HTTP/3 = HTTP semantics over QUIC. HTTP/2 = HTTP semantics over TCP+TLS. HTTP/1.1 = HTTP over TCP+TLS.
 
@@ -77,15 +77,15 @@ Alt-Svc: h3=":443"; ma=86400
 
 ### Server Implementations
 
-| Server / Library  | QUIC / HTTP/3 status                            |
-|-------------------|-------------------------------------------------|
-| nginx             | Experimental (`--with-http_v3_module`)          |
-| Caddy             | Built-in, automatic                             |
-| LiteSpeed / OpenLiteSpeed | Built-in                              |
-| HAProxy           | Supported from 2.6+                             |
-| Cloudflare        | Full QUIC support on all proxied domains        |
-| quiche (Rust)     | Low-level QUIC library by Cloudflare            |
-| msquic (C)        | Microsoft's cross-platform QUIC library         |
+| Server / Library          | QUIC / HTTP/3 status                     |
+|---------------------------|------------------------------------------|
+| nginx                     | Experimental (`--with-http_v3_module`)   |
+| Caddy                     | Built-in, automatic                      |
+| LiteSpeed / OpenLiteSpeed | Built-in                                 |
+| HAProxy                   | Supported from 2.6+                      |
+| Cloudflare                | Full QUIC support on all proxied domains |
+| quiche (Rust)             | Low-level QUIC library by Cloudflare     |
+| msquic (C)                | Microsoft's cross-platform QUIC library  |
 
 ## See also
 

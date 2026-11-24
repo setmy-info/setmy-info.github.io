@@ -56,13 +56,13 @@ pip install cdp-agentkit-python
 
 To start development fast, you need a Coinbase Developer Platform (CDP) API key.
 
-1.  **Get CDP API Key**: Register at [Coinbase Cloud](https://cloud.coinbase.com/) and create an API key.
-2.  **Set Environment Variables**:
-    ```bash
-    export CDP_API_KEY_NAME="your_key_name"
-    export CDP_API_KEY_PRIVATE_KEY="your_private_key"
-    export OPENAI_API_KEY="your_openai_key"
-    ```
+1. **Get CDP API Key**: Register at [Coinbase Cloud](https://cloud.coinbase.com/) and create an API key.
+2. **Set Environment Variables**:
+   ```bash
+   export CDP_API_KEY_NAME="your_key_name"
+   export CDP_API_KEY_PRIVATE_KEY="your_private_key"
+   export OPENAI_API_KEY="your_openai_key"
+   ```
 
 ### Quick Start Example (Python)
 
