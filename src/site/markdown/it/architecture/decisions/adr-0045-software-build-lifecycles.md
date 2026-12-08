@@ -2,8 +2,6 @@
 
 ADR-0045: Software build lifecycles Ultra-light Architecture Decision Record (ADR)
 
-> Use this when speed and simplicity are more important than detail.
-
 ## 1. Status:
 
 **Draft**
