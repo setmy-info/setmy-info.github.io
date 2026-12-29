@@ -273,6 +273,14 @@ git mv ./submodules/OLD_SUBMODULE_NAME ./submodules/NEW_SUBMODULE_NAME
 git submodule deinit -f --all
 git submodule update --init --recursive --force
 
+# Another repository importing
+git status
+git branch backup-before-import
+git remote add repo-b ANOTHER_REPO_URL
+git fetch repo-b
+git branch -r # Check another branches
+git merge repo-b/master --allow-unrelated-histories
+
 ```
 
 Starting as server
